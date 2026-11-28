@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="cofre-version" content="20261122-3">
+<meta name="cofre-version" content="20261127-1">
 <title>Cofre — Painel Financeiro</title>
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=3">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=3">
@@ -532,6 +532,24 @@
   .goalc-t{display:flex;align-items:center;gap:10px;min-width:0;flex:1 1 110px;}
   .goalc-n{font-weight:600;font-size:14px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
   .goalc .chip{flex:0 0 auto;}
+
+  /* ===== Celular / tela estreita: o app vira uma coluna so (tela grande continua como voce configurou) ===== */
+  @media (max-width:760px){
+    .app{padding:12px 12px 118px;}
+    header{padding:7px 8px 7px 16px;margin-bottom:14px;gap:8px;flex-wrap:nowrap;}
+    .wordmark{font-size:27px;flex:0 0 auto;margin-right:4px;}
+    header>div:last-child{min-width:0;flex:0 1 auto;flex-wrap:nowrap;}
+    .al-bell,.eye-btn{width:36px;height:36px;margin-right:6px;flex:0 0 auto;}
+    .sync-chip{padding:7px 9px;margin-right:6px;flex:0 0 auto;} .sync-chip .slabel{display:none;}
+    .hdr-cta{padding:0 14px;height:38px;font-size:13px;white-space:nowrap;flex:0 0 auto;}
+    .lay-bar{display:none;}
+    .dgrid{margin:0;}
+    .dgrid>.gb,.dgrid>.gb.gstk{grid-column:1 / -1 !important;}
+    .dgrid .gb{padding:5px 0;}
+    .gb.hset>:not(.gctl):not(.gresize){height:auto !important;overflow:visible !important;}
+    .gb.stretch{align-self:start;} .gb.stretch>:not(.gctl):not(.gresize){height:auto !important;}
+    .card{border-radius:22px;}
+  }
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 </head>
